@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "969242864448",
+    "project_id": "semmai-ad493",
+    "storage_bucket": "semmai-ad493.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969242864448:android:8a365a0f99040c26c568a5",
+        "android_client_info": {
+          "package_name": "com.example.alabtech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGdqHR0qzqeUz2_PeECAPJW6pZ5JP-1us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969242864448:android:183d30ea6ab1a6e8c568a5",
+        "android_client_info": {
+          "package_name": "com.semmaisevi.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGdqHR0qzqeUz2_PeECAPJW6pZ5JP-1us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
